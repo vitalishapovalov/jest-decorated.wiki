@@ -1,1 +1,1 @@
-[New Recording - 12/08/2021, 10:44:17](https://vimeo.com/586176286/121868c208)
+[Documentation](https://vitalishapovalov.github.io/jest-decorated/#/)
